@@ -1,0 +1,57 @@
+{
+  "name": "dsh-print-hub",
+  "version": "0.5.0",
+  "type": "module",
+  "description": "3D 打印设计工作台：STL/OBJ/3MF 水密/非流形/悬垂预检、3MF 材质颜色、支撑热区与参数、多件旋转排盘、方向搜索、材料/时间/成本估算、修复建议、切片参数/CLI dry-run，以及 Markdown/Artifact/画布交接。",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "lib/print.js",
+    "lib/skill.js",
+    "tests/*.mjs",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  },
+  "license": "MIT",
+  "author": {
+    "name": "coreyleung"
+  },
+  "keywords": [
+    "dsh",
+    "3d-print",
+    "stl",
+    "3mf"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/coreyleung-art/dsh-print-hub.git"
+  },
+  "homepage": "https://github.com/coreyleung-art/dsh-print-hub#readme",
+  "bugs": {
+    "url": "https://github.com/coreyleung-art/dsh-print-hub/issues"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.5 <0.3.0",
+    "node": ">=20"
+  }
+}

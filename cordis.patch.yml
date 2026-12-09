@@ -1,0 +1,5 @@
+# Print Hub bundle patch.
+- insert:
+    - id: print-hub
+      name: 'dsh-print-hub'
+      config: {}
